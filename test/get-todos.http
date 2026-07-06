@@ -1,0 +1,6 @@
+GET  http://localhost:3000/todos/
+Content-Type: 'application/json'
+
+{
+  "text": "Some new todo..."
+}
